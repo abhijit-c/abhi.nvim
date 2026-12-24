@@ -24,7 +24,7 @@ vim.keymap.set("n", "<leader>ca", vim.lsp.buf.code_action, {
   desc = "Code action",
 })
 
-vim.cmd.colorscheme('elflord')
+vim.cmd.colorscheme('habamax')
 
 vim.pack.add({
   'https://github.com/neovim/nvim-lspconfig',
@@ -109,8 +109,3 @@ vim.lsp.enable({'ty', 'ruff'})
 -- Lean configuration. Hopefully just working ?!
 vim.pack.add { "https://github.com/Julian/lean.nvim" }
 vim.g.lean_config = { mappings = true }
-
-
-if vim.g.neovide then
-	vim.o.guifont = "Noto Sans Mono:h20" -- text below applies for VimScript
-end
