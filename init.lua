@@ -33,6 +33,7 @@ vim.pack.add({
 
 require('mini.snippets').setup({})
 require('mini.completion').setup({})
+require('mini.diff').setup({})
 
 require('mini.files').setup({})
 vim.keymap.set('n', '<leader>e', '<cmd>lua MiniFiles.open()<cr>', {desc = 'File explorer'})
